@@ -13,5 +13,8 @@ Route::get('/', function () {
 Route::domain('box.localhost')->group(function(){
     Route::get('/',[BoxDashboardController::class,'index']);
     Route::get('/workspace',[BoxDashboardController::class,'workspace']);
+    Route::get('/stories/create',[BoxDashboardController::class,'createStory']);
+    Route::get('/promote',[BoxDashboardController::class,'promote']);
 });
+
 

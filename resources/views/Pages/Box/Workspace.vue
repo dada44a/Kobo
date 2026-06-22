@@ -1,5 +1,6 @@
 <script setup>
 import BoxLayout from '../../Layouts/BoxLayout.vue';
+import { Link } from '@inertiajs/vue3';
 
 const emit = defineEmits(['createStory', 'exploreStory', 'openOptions'])
 
@@ -60,14 +61,14 @@ defineProps({
                     </div>
 
                     <!-- Requested: Create A Story Button -->
-                    <button @click="emit('createStory')"
-                        class="btn btn-sm md:btn-md bg-primary  border-none normal-case rounded-xl px-3 font-semibold tracking-wide flex items-center gap-1.5 shadow-lg shadow-blue-600/10">
+                    <Link href="/stories/create"
+                        class="btn btn-sm md:btn-md bg-primary hover:bg-primary/95 text-white border-none normal-case rounded-xl px-3 font-semibold tracking-wide flex items-center gap-1.5 shadow-lg shadow-blue-600/10">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
                             stroke="currentColor" class="w-4 h-4">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                         </svg>
                         Create A Story
-                    </button>
+                    </Link>
                 </div>
 
                 <!-- Responsive Table Container -->

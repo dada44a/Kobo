@@ -14,4 +14,12 @@ class BoxDashboardController extends Controller
     public function workspace(){
         return Inertia::render('Box/Workspace');
     }
+
+    public function createStory(){
+        return Inertia::render('Box/CreateStory');
+    }
+
+    public function promote(){
+        return Inertia::render('Box/Promote');
+    }
 }
